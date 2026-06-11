@@ -1,0 +1,2 @@
+rootProject.name = 'AndroidAppLogs'
+include ':app'

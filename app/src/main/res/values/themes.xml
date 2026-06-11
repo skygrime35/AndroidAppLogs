@@ -1,0 +1,20 @@
+<resources>
+    <style name="Theme.AndroidAppLogs" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">#0D9488</item>
+        <item name="colorPrimaryVariant">#0F766E</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">#06B6D4</item>
+        <item name="colorSecondaryVariant">#0891B2</item>
+        <item name="colorOnSecondary">#0F172A</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">#0F172A</item>
+        <!-- Customize your theme here. -->
+        <item name="android:windowBackground">#0F172A</item>
+        <item name="colorSurface">#1E293B</item>
+        <item name="colorOnSurface">#F8FAFC</item>
+        <item name="android:textColorPrimary">#F8FAFC</item>
+        <item name="android:textColorSecondary">#94A3B8</item>
+    </style>
+</resources>
